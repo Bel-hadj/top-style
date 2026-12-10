@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TOP STYLE — The Next Generation of Fashion Is Live</title>
+<meta name="description" content="TOP STYLE is the digital media-incubator for independent fashion: watch live shows, shop emerging designers, read the magazine. The future is not mainstream.">
+<meta name="theme-color" content="#0D0D0D">
+<link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20.5 4.2 12.7a4.6 4.6 0 0 1 6.5-6.5L12 7.5l1.3-1.3a4.6 4.6 0 0 1 6.5 6.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6Z M9 8V6a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4v16l13-8Z" fill="currentColor"/></symbol>
+</svg>
+
+<header class="hdr" id="hdr">
+  <a class="logo" href="#/home" aria-label="TOP STYLE — home"><img src="assets/images/logo.png" alt="TOP STYLE" width="140" height="48"></a>
+  <nav class="nav" id="nav" aria-label="Main">
+    <a href="#/home" data-nav="home">Home</a>
+    <a href="#/watch" data-nav="watch">Watch</a>
+    <a href="#/shop" data-nav="shop">Shop</a>
+    <a href="#/read" data-nav="read">Read</a>
+    <a href="#/designers" data-nav="designers">Designers</a>
+    <a href="#/about" data-nav="about">About</a>
+  </nav>
+  <div class="tools">
+    <button class="icon-btn" id="btnSearch" aria-label="Search products"><svg><use href="#i-search"/></svg></button>
+    <button class="icon-btn" id="btnFavs" aria-label="Open favourites"><svg><use href="#i-heart"/></svg><span class="count" id="favCount" hidden>0</span></button>
+    <button class="icon-btn" id="btnCart" aria-label="Open bag"><svg><use href="#i-bag"/></svg><span class="count" id="cartCount">0</span></button>
+    <button class="icon-btn burger" id="btnMenu" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><svg><use href="#i-menu"/></svg></button>
+  </div>
+</header>
+
+<div class="ticker" aria-hidden="true"><div class="ticker-track" id="ticker"></div></div>
+
+<main id="main" tabindex="-1">
+
+<!-- HOME -->
+<section class="view" id="view-home" data-title="TOP STYLE — The Next Generation of Fashion Is Live">
+  <div class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">Issue 001 / Season 01</p>
+      <h1 class="mega">The next generation of fashion is <em>live.</em></h1>
+      <p class="lead">Discover emerging designers. Watch the culture. Shop the future.</p>
+      <div class="btn-row">
+        <a class="btn" href="#/watch">Watch the show</a>
+        <a class="btn ghost" href="#/shop">Explore the shop</a>
+      </div>
+    </div>
+    <figure class="hero-photo">
+      <img src="assets/images/street-duo.webp" alt="Two men in vintage denim jackets and baggy trousers on a busy Paris street" width="736" height="920" fetchpriority="high">
+      <figcaption>Street, Paris — Season 01</figcaption>
+    </figure>
+    <p class="vert" aria-hidden="true">The future is not mainstream.</p>
+  </div>
+
+  <ul class="pillars" id="pillars"></ul>
+
+  <div class="wrap section" id="homeLive">
+    <header class="sec-head"><p class="eyebrow">On air</p><h2 class="h2">Next live show</h2><a class="more" href="#/watch">All shows</a></header>
+    <div class="live-card" id="liveHome"></div>
+  </div>
+
+  <div class="wrap section">
+    <header class="sec-head"><p class="eyebrow">New this season</p><h2 class="h2">Latest drops</h2><a class="more" href="#/shop">Full shop</a></header>
+    <div class="grid products" id="dropsGrid"></div>
+  </div>
+
+  <div class="wrap section">
+    <header class="sec-head"><p class="eyebrow">Discover</p><h2 class="h2">Emerging designers</h2><a class="more" href="#/designers">All designers</a></header>
+    <div class="grid designers-mini" id="designersHome"></div>
+  </div>
+
+  <div class="paper section" id="magHome">
+    <div class="wrap mag-teaser">
+      <div class="cover" role="img" aria-label="Cover of TOP STYLE magazine, Issue 001">
+        <img src="assets/images/beanie.webp" alt="" loading="lazy" width="516" height="1024">
+        <div class="cover-ui"><span>Issue 001</span><b>TOP STYLE</b><small>Independent fashion — Season 01</small></div>
+      </div>
+      <div class="mag-copy">
+        <p class="eyebrow dark">The magazine</p>
+        <h2 class="h2">Top Style — Issue 001</h2>
+        <p>Designer stories, interviews and street culture from the first season. Digital edition, 3 €.</p>
+        <div class="btn-row">
+          <a class="btn dark" href="#/read">Discover the issue</a>
+          <button class="btn ghost-dark" data-buy-mag>Buy — 3 €</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap section">
+    <header class="sec-head"><p class="eyebrow">Fashion editorial</p><h2 class="h2">Fashion editorial</h2><a class="more" href="#/read">Read more</a></header>
+    <div class="grid editorial" id="editorialHome"></div>
+  </div>
+
+  <div class="join section">
+    <div class="wrap join-in">
+      <h2 class="mega sm">Join the movement</h2>
+      <form class="inline-form" id="newsForm" novalidate>
+        <label for="newsEmail" class="sr">Email address</label>
+        <input id="newsEmail" type="email" placeholder="Your email" autocomplete="email" required>
+        <button class="btn dark" type="submit">Subscribe</button>
+        <p class="form-msg" id="newsMsg" role="status"></p>
+      </form>
+      <p class="fine">One email per drop. No spam. Demo form — nothing is sent.</p>
+    </div>
+  </div>
+</section>
+
+<!-- WATCH -->
+<section class="view" id="view-watch" hidden data-title="Watch — TOP STYLE Live">
+  <div class="wrap page-head">
+    <p class="eyebrow">Watch</p>
+    <h1 class="mega sm">Live. Every two weeks.</h1>
+    <p class="lead">Two shows a month. Three designers per episode. Replays land three days after broadcast.</p>
+  </div>
+  <div class="wrap">
+    <div class="stage" id="stage"></div>
+    <p class="fine">Twitch and YouTube buttons point to demo links: official TOP STYLE channels are not live yet.</p>
+  </div>
+  <div class="wrap section">
+    <header class="sec-head"><p class="eyebrow">Support a designer</p><h2 class="h2">Vote for your favourite</h2></header>
+    <p class="lead small" id="voteIntro"></p>
+    <div class="votes" id="votes"></div>
+  </div>
+  <div class="wrap section">
+    <header class="sec-head"><p class="eyebrow">Schedule</p><h2 class="h2">Upcoming shows</h2></header>
+    <ol class="calendar" id="calendar"></ol>
+  </div>
+  <div class="wrap section">
+    <header class="sec-head"><p class="eyebrow">Catch up</p><h2 class="h2">Replays</h2></header>
+    <div class="grid replays" id="replays"></div>
+  </div>
+  <div class="wrap section">
+    <header class="sec-head"><p class="eyebrow">Guests</p><h2 class="h2">Meet the designers on air</h2></header>
+    <div class="grid guests" id="guests"></div>
+  </div>
+</section>
+
+<!-- SHOP -->
+<section class="view" id="view-shop" hidden data-title="Shop — TOP STYLE Marketplace">
+  <div class="wrap page-head">
+    <p class="eyebrow">Shop</p>
+    <h1 class="mega sm">The drop shelf.</h1>
+    <p class="lead">Independent designers. Limited runs. <b class="lime">Demo store — prices are fictional and no payment is taken.</b></p>
+  </div>
+  <div class="wrap">
+    <div class="filters" role="search">
+      <div class="f-search"><label for="q" class="sr">Search products</label><svg aria-hidden="true"><use href="#i-search"/></svg><input id="q" type="search" placeholder="Search products, designers…" autocomplete="off"></div>
+      <div class="chips" id="cats" role="group" aria-label="Category"></div>
+      <div class="f-row">
+        <label class="f-range">Max price <output id="priceOut">€250</output><input id="price" type="range" min="30" max="250" step="5" value="250"></label>
+        <label class="f-sort">Sort <select id="sort"><option value="new">Featured</option><option value="asc">Price: low to high</option><option value="desc">Price: high to low</option></select></label>
+        <button class="link-btn" id="resetFilters" type="button">Reset</button>
+      </div>
+      <p class="f-tag" id="designerTag" hidden></p>
+    </div>
+    <p class="result-count" id="resultCount" aria-live="polite"></p>
+    <div class="grid products" id="shopGrid"></div>
+  </div>
+</section>
+
+<!-- READ -->
+<section class="view" id="view-read" hidden data-title="Read — TOP STYLE Issue 001">
+  <div class="paper mag-hero">
+    <div class="wrap">
+      <p class="eyebrow dark">The magazine / Digital edition</p>
+      <h1 class="mega mag-title">Top Style — <span>Issue 001</span></h1>
+      <div class="mag-grid">
+        <div class="cover big" role="img" aria-label="Cover of TOP STYLE magazine, Issue 001">
+          <img src="assets/images/beanie.webp" alt="" width="516" height="1024">
+          <div class="cover-ui"><span>Issue 001</span><b>TOP STYLE</b><small>The future is not mainstream</small></div>
+        </div>
+        <div class="mag-side">
+          <p class="price-tag">3 €<small>Digital issue</small></p>
+          <p class="cols">Issue 001 follows the first season of TOP STYLE: three designers, six stories and one question — who gets to define what is next? Inside, long interviews with independent makers, a field guide to oversized silhouettes, and a photo essay shot on the street between the shows.</p>
+          <p class="cols">Every story links back to the live show and the shop, so you can watch it, read it and wear it.</p>
+          <div class="btn-row">
+            <button class="btn dark" data-read-preview>Read the preview</button>
+            <button class="btn ghost-dark" data-buy-mag>Buy the issue — 3 €</button>
+          </div>
+          <p class="fine dark">Demo purchase — no payment is taken.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="wrap section">
+    <header class="sec-head"><p class="eyebrow">Inside the issue</p><h2 class="h2">Stories</h2></header>
+    <div class="chips" id="readCats" role="group" aria-label="Filter stories"></div>
+    <div class="grid stories" id="stories"></div>
+  </div>
+  <div class="wrap section">
+    <header class="sec-head"><p class="eyebrow">Fashion photography</p><h2 class="h2">Between the shows</h2></header>
+    <div class="photo-essay" id="essay"></div>
+  </div>
+</section>
+
+<!-- DESIGNERS -->
+<section class="view" id="view-designers" hidden data-title="Designers — TOP STYLE">
+  <div class="wrap page-head">
+    <p class="eyebrow">Designers</p>
+    <h1 class="mega sm">Meet the makers.</h1>
+    <p class="lead">Three independent voices featured in Season 01. Demo profiles.</p>
+  </div>
+  <div class="wrap" id="designerList"></div>
+  <div class="wrap section" id="apply">
+    <div class="apply">
+      <div>
+        <p class="eyebrow">Open call</p>
+        <h2 class="mega sm">Become a TOP STYLE designer</h2>
+        <p class="lead small">Tell us who you are. Selected designers are invited on air, in the magazine and in the shop.</p>
+      </div>
+      <form class="form" id="applyForm" novalidate>
+        <div class="row2">
+          <label>Name<input name="name" required autocomplete="name"></label>
+          <label>Brand<input name="brand" required></label>
+        </div>
+        <label>Email<input name="email" type="email" required autocomplete="email"></label>
+        <div class="row2">
+          <label>Instagram<input name="instagram" placeholder="@yourbrand" required></label>
+          <label>Portfolio<input name="portfolio" type="url" placeholder="https://" required></label>
+        </div>
+        <label>Your project<textarea name="project" rows="4" required minlength="20"></textarea></label>
+        <button class="btn" type="submit">Send application</button>
+        <p class="form-msg" id="applyMsg" role="status"></p>
+        <p class="fine">Demo form: data stays in your browser and is not sent anywhere.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="view" id="view-about" hidden data-title="About — TOP STYLE">
+  <div class="wrap page-head">
+    <p class="eyebrow">About</p>
+    <h1 class="mega sm">Not another platform.</h1>
+    <p class="lead">TOP STYLE is a digital media-incubator. We give independent designers visibility through live shows, storytelling, a magazine and a shop.</p>
+  </div>
+  <div class="wrap">
+    <div class="about-grid" id="aboutSteps"></div>
+  </div>
+  <div class="wrap section about-split">
+    <img src="assets/images/cafe-duo.webp" alt="Two friends in oversized black and checked shirts with wide trousers" loading="lazy" width="589" height="1047">
+    <div>
+      <p class="eyebrow">The idea</p>
+      <h2 class="h2">Fashion on repeat is boring.</h2>
+      <p class="cols">The same labels get the same spotlight. Meanwhile, independent designers make the clothes people actually want to talk about. TOP STYLE puts them in front of an audience that is curious, young and ready to buy — and keeps the loop going: visibility, sales, more designers.</p>
+      <p class="cols">Watch the show on Twitch, read the story in the magazine, buy the piece in the shop.</p>
+    </div>
+  </div>
+  <div class="wrap section">
+    <header class="sec-head"><p class="eyebrow">The crew</p><h2 class="h2">Meet the team</h2></header>
+    <div class="grid team" id="team"></div>
+  </div>
+  <div class="wrap section">
+    <div class="partners">
+      <div>
+        <p class="eyebrow">Partners &amp; sponsors</p>
+        <h2 class="h2">Build the next generation with us.</h2>
+        <p class="lead small">Brands that want authentic access to an engaged fashion community can sponsor an episode, a drop or a magazine page.</p>
+        <button class="btn" id="btnPartner">Become a partner</button>
+      </div>
+      <ul class="slots"><li>Your brand<br><small>Episode partner</small></li><li>Your brand<br><small>Drop partner</small></li><li>Your brand<br><small>Magazine partner</small></li><li>Your brand<br><small>Community partner</small></li></ul>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="ftr">
+  <div class="wrap ftr-in">
+    <img src="assets/images/logo.png" alt="TOP STYLE" width="160" height="55" loading="lazy">
+    <p class="ftr-claim">The future is not mainstream.</p>
+    <nav aria-label="Footer"><a href="#/watch">Watch</a><a href="#/shop">Shop</a><a href="#/read">Read</a><a href="#/designers">Designers</a><a href="#/about">About</a></nav>
+    <p class="fine">Demonstration website. Products, prices, designers, shows and links are fictional placeholders. Photographs are taken from the TOP STYLE business-plan deck; usage rights to be confirmed before any public launch.</p>
+  </div>
+</footer>
+
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="drawer" aria-label="Side panel" aria-hidden="true" inert></aside>
+<dialog class="dlg" id="dlg" aria-labelledby="dlgTitle"></dialog>
+<div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
